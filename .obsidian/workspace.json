@@ -11,14 +11,13 @@
             "id": "a607afcbd77b3dba",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "bases",
               "state": {
-                "file": "1111.md",
-                "mode": "source",
-                "source": false
+                "file": "未命名.base",
+                "viewName": "表格"
               },
-              "icon": "lucide-file",
-              "title": "1111"
+              "icon": "lucide-table",
+              "title": "未命名"
             }
           }
         ]
@@ -164,13 +163,23 @@
               "icon": "lucide-list",
               "title": "测试2 的大纲"
             }
+          },
+          {
+            "id": "edd98e11703818f8",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -184,12 +193,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a607afcbd77b3dba",
+  "active": "3d055b02c136deb4",
   "lastOpenFiles": [
-    "测试333",
-    "测试2.md",
+    "未命名.base",
     "1111.md",
+    "测试2.md",
     "测试.md",
+    "测试333",
     "未命名/未命名.canvas",
     "新建 文本文档.txt",
     "未命名/未命名.base",
@@ -203,7 +213,6 @@
     "未命名 4",
     "未命名 3",
     "未命名 2",
-    "未命名 1",
     "未命名 1.md"
   ]
 }
